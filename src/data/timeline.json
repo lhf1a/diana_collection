@@ -1,0 +1,379 @@
+{
+  "updatedAt": "2026-06-24",
+  "sources": {
+    "guide": {
+      "label": "官周图鉴④",
+      "url": "https://www.bilibili.com/video/BV1Wa4y1y7zu/"
+    },
+    "whiteValentine": {
+      "label": "2024 白色情人节动态",
+      "url": "https://www.bilibili.com/opus/907937192830042291"
+    },
+    "birthday2023A": {
+      "label": "2023 生日礼开箱 A",
+      "url": "https://www.bilibili.com/video/BV1YP411C7fA/"
+    },
+    "birthday2023B": {
+      "label": "2023 生日礼开箱 B",
+      "url": "https://www.bilibili.com/video/BV1Rh411A7JR/"
+    },
+    "anniv2023": {
+      "label": "三周年舰礼开箱",
+      "url": "https://www.bilibili.com/video/BV1Px421S7wc/"
+    },
+    "fourAnniv": {
+      "label": "四周年发货归档",
+      "url": "https://t.me/s/Asoul_Updates?before=16939&q=%23b%E7%AB%99%E8%BD%AC%E5%8F%91"
+    },
+    "birthday2024": {
+      "label": "2024 糖果梦工厂归档",
+      "url": "https://t.me/s/ASOUL_Updates/12739"
+    },
+    "birthday2025": {
+      "label": "2025 生日礼开箱",
+      "url": "https://www.bilibili.com/video/BV1jCgZzvEDC/"
+    },
+    "fiveAnniv": {
+      "label": "五周年官方动态",
+      "url": "https://www.bilibili.com/opus/1146543954915753992"
+    },
+    "birthday2026Address": {
+      "label": "2026 生日礼地址登记",
+      "url": "https://www.sina.cn/news/detail/5277447433487182.html"
+    },
+    "birthday2026Event": {
+      "label": "2026 生日会报道",
+      "url": "https://www.gamersky.com/news/202603/2105558.shtml"
+    },
+    "dianaProfile": {
+      "label": "嘉然资料页",
+      "url": "https://zh.moegirl.org.cn/%E5%98%89%E7%84%B6"
+    },
+    "threeAnnivMirror": {
+      "label": "三周年官方转发镜像",
+      "url": "https://www.facebook.com/100083757132086/posts/310923381709564/"
+    },
+    "twoAnniv": {
+      "label": "二周年舰礼报道",
+      "url": "https://hy.stock.cnfol.com/dianzixinxijishu/20221125/29953345.shtml"
+    }
+  },
+  "nodes": [
+    {
+      "id": "regular-01",
+      "sortDate": "2020-12-01",
+      "date": "2020-12",
+      "window": "2020.12 - 2021.03",
+      "category": "常规舰礼",
+      "title": "第 1 期 嘉然款亚克力摆台",
+      "items": ["嘉然单人亚克力摆台"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/一期.jpeg",
+        "alt": "第 1 期嘉然款亚克力摆台样图"
+      },
+      "note": "粉丝图鉴中可见“一期亚克力摆台”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-02",
+      "sortDate": "2021-04-01",
+      "date": "2021-04",
+      "window": "2021.04 - 2021.06",
+      "category": "常规舰礼",
+      "title": "第 2 期 嘉然款温感海报",
+      "items": ["嘉然温感海报"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/二期.jpeg",
+        "alt": "第 2 期嘉然款温感海报样图"
+      },
+      "note": "图鉴帧标注“二期温感海报”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-03",
+      "sortDate": "2021-07-01",
+      "date": "2021-07",
+      "window": "2021.07 - 2021.09",
+      "category": "常规舰礼",
+      "title": "第 3 期 嘉然款国风立牌",
+      "items": ["嘉然国风立体立牌"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/三期.jpeg",
+        "alt": "第 3 期嘉然款国风立牌样图"
+      },
+      "note": "图鉴帧标注“三期国风立牌”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-04",
+      "sortDate": "2021-10-01",
+      "date": "2021-10",
+      "window": "2021.10 - 2021.12",
+      "category": "常规舰礼",
+      "title": "第 4 期 嘉然款亚克力拼图摆台",
+      "items": ["约 80 片亚克力拼图摆台"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/四期.jpeg",
+        "alt": "第 4 期嘉然款亚克力拼图摆台样图"
+      },
+      "note": "图鉴帧标注“四期亚克力拼图摆台”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-05",
+      "sortDate": "2022-01-01",
+      "date": "2022-01",
+      "window": "2022.01 - 2022.03",
+      "category": "常规舰礼",
+      "title": "第 5 期 嘉然款国风卷画",
+      "items": ["嘉然国风卷画"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/五期.jpeg",
+        "alt": "第 5 期嘉然款国风卷画样图"
+      },
+      "note": "图鉴帧标注“五期国风卷画”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-06",
+      "sortDate": "2022-04-01",
+      "date": "2022-04",
+      "window": "2022.04 - 2022.06",
+      "category": "常规舰礼",
+      "title": "第 6 期 嘉然款小盒蛋",
+      "items": ["嘉然小盒蛋 / 盲盒摆件"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/六期.jpeg",
+        "alt": "第 6 期嘉然款小盒蛋样图"
+      },
+      "note": "图鉴帧标注“六期小盒蛋”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-07",
+      "sortDate": "2022-07-01",
+      "date": "2022-07",
+      "window": "2022.07 - 2022.09",
+      "category": "常规舰礼",
+      "title": "第 7 期 嘉然款小动物挂件",
+      "items": ["小动物造型挂件或挂饰，品名需二次校对"],
+      "confidence": "待核",
+      "image": {
+        "src": "/images/七期.jpeg",
+        "alt": "第 7 期嘉然款小动物挂件样图"
+      },
+      "note": "图鉴帧能确认第七期为小动物造型，但字幕品名不够清晰。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-08",
+      "sortDate": "2022-10-01",
+      "date": "2022-10",
+      "window": "2022.10 - 2022.12",
+      "category": "常规舰礼",
+      "title": "第 8 期 嘉然款多功能亚克力立牌",
+      "items": ["多功能亚克力立牌"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/八期.jpeg",
+        "alt": "第 8 期嘉然款多功能亚克力立牌样图"
+      },
+      "note": "图鉴帧标注“八期多功能亚克力立牌”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "anniv-2022",
+      "sortDate": "2022-12-11",
+      "date": "2022-12",
+      "window": "2022.12.11",
+      "category": "周年礼",
+      "title": "A-SOUL 二周年特殊舰礼",
+      "items": ["新 EP 实体光碟礼包", "编号版实体专辑", "备注成员后可关联对应成员第八期常规船员福利"],
+      "confidence": "官方",
+      "note": "公开报道提到二周年纪念直播当天上舰可获新 EP 实体光碟礼包；早期报道页面可能有镜像/失效风险。",
+      "sourceKeys": ["twoAnniv"]
+    },
+    {
+      "id": "regular-09",
+      "sortDate": "2023-01-01",
+      "date": "2023-01",
+      "window": "2023.01 - 2023.03",
+      "category": "常规舰礼",
+      "title": "第 9 期 嘉然款新春挂件",
+      "items": ["嘉然新春挂件"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/九期.jpeg",
+        "alt": "第 9 期嘉然款新春挂件样图"
+      },
+      "note": "图鉴帧标注“九期新春挂件”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "birthday-2023",
+      "sortDate": "2023-03-05",
+      "date": "2023-03",
+      "window": "2023 生日会，约 2023.07 到货开箱",
+      "category": "生日礼",
+      "title": "2023 嘉然生日会特殊舰礼",
+      "items": ["粉色生日主题礼盒", "卷轴海报 / 挂画", "小卡、明信片、亚克力件等", "限定视频《小然的梦境》相关介质或兑换信息"],
+      "confidence": "开箱",
+      "image": {
+        "src": "/images/2023生日.jpeg",
+        "alt": "2023 嘉然生日会特殊舰礼样图"
+      },
+      "note": "两条 2023 年 7 月开箱视频可佐证礼盒和《小然的梦境》限定视频；细项以清晰返图继续补。",
+      "sourceKeys": ["birthday2023A", "birthday2023B"]
+    },
+    {
+      "id": "regular-10",
+      "sortDate": "2023-04-01",
+      "date": "2023-04",
+      "window": "2023.04 - 2023.06",
+      "category": "常规舰礼",
+      "title": "第 10 期 嘉然款夏日鼠标垫",
+      "items": ["嘉然夏日鼠标垫"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/十期.jpeg",
+        "alt": "第 10 期嘉然款夏日鼠标垫样图"
+      },
+      "note": "图鉴帧标注“十期夏日鼠标垫”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-11",
+      "sortDate": "2023-07-01",
+      "date": "2023-07",
+      "window": "2023.07 - 2023.09",
+      "category": "常规舰礼",
+      "title": "第 11 期 嘉然款金属书签",
+      "items": ["嘉然金属书签"],
+      "confidence": "图鉴",
+      "image": {
+        "src": "/images/十一期.jpeg",
+        "alt": "第 11 期嘉然款金属书签样图"
+      },
+      "note": "图鉴帧标注“十一期金属书签”。",
+      "sourceKeys": ["guide"]
+    },
+    {
+      "id": "regular-12-anniv-2023",
+      "sortDate": "2023-12-10",
+      "date": "2023-10 / 2023-12",
+      "window": "2023.10 - 2023.12 / 2023.12.10",
+      "category": "常规舰礼",
+      "categories": ["常规舰礼", "周年礼"],
+      "title": "第 12 期 / A-SOUL 三周年特殊舰礼",
+      "items": ["第 12 期嘉然相关常规船员福利", "A-SOUL 三周年特殊舰礼", "《绽放 Bloom（下）》实体 EP / After Party 线上直播观影券等"],
+      "confidence": "开箱",
+      "image": {
+        "src": "/images/十二期合并三周年.jpeg",
+        "alt": "第 12 期合并 A-SOUL 三周年特殊舰礼样图"
+      },
+      "note": "用户补充图片按“十二期合并三周年”命名，卡片将第 12 期与 2023 三周年特殊舰礼合并展示。",
+      "sourceKeys": ["guide", "threeAnnivMirror", "anniv2023"]
+    },
+    {
+      "id": "regular-13",
+      "sortDate": "2024-03-09",
+      "date": "2024-03",
+      "window": "2024.01 - 2024.03 / 2024.03.09",
+      "category": "常规舰礼",
+      "categories": ["常规舰礼", "生日礼"],
+      "title": "第 13 期 / 2024 嘉然生日会“糖果梦工厂”",
+      "items": ["第 13 期嘉然相关常规船员福利", "2024 嘉然生日会“糖果梦工厂”特殊舰礼"],
+      "confidence": "待核",
+      "image": {
+        "src": "/images/十三期合并生日会.jpeg",
+        "alt": "第 13 期合并 2024 嘉然生日会样图"
+      },
+      "note": "用户补充图片按“十三期合并生日会”命名，卡片将第 13 期与 2024 生日会合并展示。",
+      "sourceKeys": ["guide", "birthday2024"]
+    },
+    {
+      "id": "festival-2024-white-valentine",
+      "sortDate": "2024-03-14",
+      "date": "2024-03",
+      "window": "2024.03.14",
+      "category": "节日礼",
+      "title": "白色情人节限定涂鸦小卡（嘉然款）",
+      "items": ["成员白色情人节限定涂鸦小卡，电子印刷版", "当晚大航海天选追加亲笔涂鸦小卡抽奖"],
+      "confidence": "官方",
+      "note": "官方动态说明此为活动追加船员福利，并注明与嘉然生日会特殊船员福利不叠加。",
+      "sourceKeys": ["whiteValentine"]
+    },
+    {
+      "id": "regular-14-anniv-2024",
+      "sortDate": "2024-12-21",
+      "date": "2024-12",
+      "window": "2024 下半年 / 2024.12.21",
+      "category": "周年礼",
+      "categories": ["常规舰礼", "周年礼"],
+      "title": "第 14 期 / A-SOUL 四周年特殊舰礼",
+      "items": ["第 14 期嘉然相关常规船员福利", "A-SOUL 四周年特殊舰礼", "EP 制作周期较长，提督亲签成员备注"],
+      "confidence": "官方",
+      "image": {
+        "src": "/images/十四期2024下四周年.jpg",
+        "alt": "第 14 期合并 A-SOUL 四周年样图"
+      },
+      "note": "用户补充图片按“十四期2024下四周年”命名，卡片将第 14 期与四周年合并展示。",
+      "sourceKeys": ["guide", "fourAnniv"]
+    },
+    {
+      "id": "regular-15-birthday-2025",
+      "sortDate": "2025-03-07",
+      "date": "2025-03",
+      "window": "2025 生日会，约 2025.06 到货开箱",
+      "category": "生日礼",
+      "categories": ["常规舰礼", "生日礼"],
+      "title": "第 15 期 / 2025 嘉然生日会特殊舰礼",
+      "items": ["第 15 期嘉然相关常规船员福利", "主题海报 / 画板", "明信片、小卡", "亚克力挂件 / 吊牌等"],
+      "confidence": "开箱",
+      "image": {
+        "src": "/images/十五期合并生日会.jpeg",
+        "alt": "第 15 期合并 2025 嘉然生日会样图"
+      },
+      "note": "用户补充图片按“十五期合并生日会”命名，卡片将第 15 期与 2025 生日会合并展示。",
+      "sourceKeys": ["guide", "birthday2025"]
+    },
+    {
+      "id": "anniv-2025",
+      "sortDate": "2025-12-20",
+      "date": "2025-12",
+      "window": "2025.12.20",
+      "category": "周年礼",
+      "title": "A-SOUL 五周年《锚定黎明》2026 台历套装",
+      "items": ["2026 A-SOUL 实体台历", "五周年主题海报", "成员单人三视图书签", "三人合影透卡、小卡 SET", "亚克力色纸、拍立得 SET", "提督亲签版；总督 TO 签版"],
+      "confidence": "官方",
+      "image": {
+        "src": "/images/anniv-2025.png",
+        "alt": "A-SOUL 五周年锚定黎明船员福利官方长图"
+      },
+      "note": "官方动态和长图明确活动时间、获取等级与套装内容。",
+      "sourceKeys": ["fiveAnniv"]
+    },
+    {
+      "id": "birthday-2026",
+      "sortDate": "2026-03-14",
+      "date": "2026-03",
+      "window": "2026.03.14；地址登记 2026.03.17",
+      "category": "生日礼",
+      "title": "2026 嘉然生日会“以爱之名”特殊舰礼",
+      "items": ["2026 嘉然生日会特殊船员福利", "地址登记开放；预计 2-3 个月后发出", "具体实物清单待发货返图"],
+      "confidence": "官方",
+      "image": {
+        "src": "/images/2026生日.png",
+        "alt": "2026 嘉然生日会以爱之名特殊舰礼样图"
+      },
+      "note": "微博镜像确认特殊船员福利地址登记和发货时间窗；截至 2026-06-24 未核到完整清单。",
+      "sourceKeys": ["birthday2026Address", "birthday2026Event"]
+    }
+  ]
+}

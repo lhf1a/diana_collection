@@ -1,0 +1,13 @@
+{
+  "name": "diana-collection",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Express server for the Diana offline gifts timeline cabinet.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

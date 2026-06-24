@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>嘉然线下礼品 Timeline 陈列柜</title>
+    <meta
+      name="description"
+      content="嘉然舰礼、节日礼、生日礼线下礼品时间线陈列柜。勾选拥有项并在浏览器内生成无状态收藏截图。"
+    >
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c95f7e'/%3E%3Cpath d='M8 18l5 5L24 9' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css?v=20260624-carousel">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace-band" aria-labelledby="app-title">
+        <div class="workspace-copy">
+          <p class="eyebrow">A-SOUL / Diana gifts archive</p>
+          <h1 id="app-title">嘉然礼品陈列柜</h1>
+          <p class="intro">
+            资料整理至 2026-06-24。勾选你拥有的礼品，在时间线末尾输入 ID，即可在本地生成一张拥有清单时间线截图。
+          </p>
+        </div>
+
+        <aside class="visual-board" aria-label="每期礼品图片轮播">
+          <div class="hero-carousel" id="hero-carousel" aria-live="polite">
+            <div class="hero-carousel-stage">
+              <img id="hero-carousel-image" alt="">
+            </div>
+            <div class="hero-carousel-meta">
+              <p id="hero-carousel-kicker">Timeline images</p>
+              <h2 id="hero-carousel-title">礼品图片加载中</h2>
+              <span id="hero-carousel-count">0 / 0</span>
+            </div>
+            <div class="hero-carousel-actions" aria-label="轮播控制">
+              <button id="hero-carousel-prev" class="icon-action" type="button" aria-label="上一张" title="上一张">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <div id="hero-carousel-dots" class="hero-carousel-dots" aria-label="轮播页码"></div>
+              <button id="hero-carousel-next" class="icon-action" type="button" aria-label="下一张" title="下一张">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="tools-band" aria-label="筛选工具">
+        <div class="filter-row" role="group" aria-label="礼品类型筛选">
+          <button class="filter-chip is-active" type="button" data-filter="全部">全部</button>
+          <button class="filter-chip" type="button" data-filter="常规舰礼">常规舰礼</button>
+          <button class="filter-chip" type="button" data-filter="周年礼">周年礼</button>
+          <button class="filter-chip" type="button" data-filter="生日礼">生日礼</button>
+          <button class="filter-chip" type="button" data-filter="节日礼">节日礼</button>
+          <button class="filter-chip" type="button" data-filter="待核对">待核对</button>
+        </div>
+        <label class="search-field">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg>
+          </span>
+          <input id="search-input" type="search" placeholder="搜索：台历、生日、EP、白色情人节...">
+        </label>
+      </section>
+
+      <section class="timeline-band" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Timeline</p>
+            <h2 id="timeline-title">按获得时间串起礼品</h2>
+          </div>
+          <p id="result-count" class="result-count"></p>
+        </div>
+        <div id="timeline" class="timeline" aria-live="polite"></div>
+
+        <div class="control-panel timeline-save-panel" aria-label="收藏操作">
+          <label class="id-field">
+            <span>展示 ID</span>
+            <input id="collector-id" type="text" maxlength="32" placeholder="例如：嘉心糖001">
+          </label>
+          <div class="action-row">
+            <button id="download-btn" class="primary-action" type="button">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>
+              </span>
+              保存时间线图
+            </button>
+            <button id="select-all-btn" class="ghost-action" type="button">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+              </span>
+              全选已核
+            </button>
+            <button id="clear-btn" class="icon-action" type="button" aria-label="清空已选" title="清空已选">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2m-8 0 1 13h8l1-13"/></svg>
+            </button>
+          </div>
+          <div class="status-grid" aria-live="polite">
+            <div><strong id="owned-count">0</strong><span>已拥有</span></div>
+            <div><strong id="total-count">0</strong><span>条资料</span></div>
+            <div><strong id="verified-count">0</strong><span>已核资料</span></div>
+          </div>
+          <div id="save-result" class="save-result" hidden>
+            <span id="save-status">截图已生成</span>
+            <a id="download-link" href="#" download>下载 PNG</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="snapshot-modal" class="snapshot-modal" role="dialog" aria-modal="true" aria-labelledby="snapshot-modal-title" hidden>
+      <div class="snapshot-modal-window">
+        <div class="snapshot-modal-header">
+          <div>
+            <p class="eyebrow">Snapshot</p>
+            <h2 id="snapshot-modal-title">时间线截图</h2>
+          </div>
+          <button id="snapshot-modal-close" class="icon-action" type="button" aria-label="关闭预览" title="关闭预览">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <p class="snapshot-modal-guide">长按图片保存到相册</p>
+        <div class="snapshot-modal-body">
+          <img id="modal-preview-image" class="modal-preview-image" alt="已拥有礼品时间线截图预览">
+        </div>
+        <a id="modal-download-link" class="modal-download-link" href="#" download>下载 PNG</a>
+      </div>
+    </div>
+
+    <script src="app.js?v=20260624-carousel"></script>
+  </body>
+</html>
